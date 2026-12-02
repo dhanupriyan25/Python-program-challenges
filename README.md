@@ -120,11 +120,11 @@ h = int(input())
 square = a * a
 rectangle = l * b
 circle = 3.14 * r * r
-triangle = 0.5 * B * h
+triangle = int(0.5 * B * h)
 print("Area of Square=", square, sep="")
 print("Area of Rectangle=", rectangle, sep="")
 print(f"Area of Circle={circle:.2f}")
-print("Area of Triangle=", int(triangle) if triangle.is_integer() else triangle, sep="")
+print("Area of Triangle=", triangle, sep="")
 ----------------------------------------------------------------------------------------------------
 
 12.Veena wants to learn how to calculate the perimeter of different shapes — Square, Rectangle, Circle, and Triangle — to implement them in programming.
