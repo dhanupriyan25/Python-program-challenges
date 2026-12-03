@@ -166,7 +166,49 @@ if year%400==0 or (year%4==0 and year%100!=0):
   print("Leap Year")
 else:
   print("Not a Leap Year")
+----------------------------------------------------------------------------------------------------
+8.Traffic Signal Management
+A traffic management system receives a signal color as input and displays the appropriate instruction to the vehicles.
 
+The traffic signal instructions are given below:
 
+Red: Vehicles must stop.
+Yellow: Vehicles must get ready.
+Green: Vehicles can move.
+Any other input: Invalid signal.
+Write a Python program to display the appropriate instruction based on the given traffic signal color.
 
+color=str(input())
+if color=='Red':
+  print("Stop")
+elif color=='Yellow':
+  print(" Get Ready")
+elif color=='Green':
+  print("Go")
+else:
+  print("Invalid signal")
+-------------------------------------------------------------------------------------------------------
+9.Employee Attendance Eligibility
+A company determines an employee's attendance status based on the percentage of attendance.
 
+The attendance categories are given below:
+
+95%–100%: Excellent Attendance.
+85%–94%: Good Attendance.
+75%–84%: Eligible for Examination.
+Below 75%: Not Eligible.
+Write a Python program to calculate the attendance percentage and display the corresponding attendance status.
+
+total=int(input())
+present=int(input())
+per=(present/total)*100
+print(f"Attendance Percentage: { per:.2f}%")
+if per>=95:
+  print("Excellent Attendance")
+elif per>=85:
+  print("Good Attendance")
+elif per>=75:
+  print("Eligible for Examination")
+else:
+  print("Not Eligible")
+----------------------------------------------------------------------------------------------------
