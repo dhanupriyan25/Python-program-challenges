@@ -19,7 +19,7 @@ for i in range(a,b+1):
     print(i,end=" ")
 if h==False:
   print(-1)
-
+-------------------------------------------------------------------------------
 2. Given a positive integer N, find the digit that appears most often in its decimal representation. If multiple digits share the highest frequency, output the smallest of those digits.
 
 n=input()
