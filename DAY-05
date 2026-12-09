@@ -1,0 +1,34 @@
+                                          DAY-05
+-----------------------------------------------------------------------
+1.Python Quotes:
+Create and display three strings: one enclosed in single quotes, one in double quotes, and one in triple quotes. The triple-quoted string should contain two lines. No input is required.
+
+s='Welcome to Python'
+print(s)
+d=("Python Programming")
+print(d)
+e=("""Python is easy to learn.\nIt is a beginner-friendly language.""")
+print(e)
+---------------------------------------------------
+2.String Length:
+Given a string, find its length without using the len() function. Count every character, including spaces and symbols. You may use a loop and a counter.
+A minus sign is just another character. For example, the string -123 has length 4.
+
+s=input()
+count=0
+for c in s:
+  count+=1
+print(count)
+--------------------------------------------------------------------
+3.String Indexing:
+Given a non-empty string, print its first, middle, and last characters in that order. Use indexing to access the characters.
+For the middle character, use index length // 2. This selects the right-middle character when the string has an even number of characters.
+
+s = input()
+count=0
+for c in s:
+  count+=1
+print(s[0], s[count// 2], s[-1])
+
+
+
