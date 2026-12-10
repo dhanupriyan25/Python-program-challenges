@@ -1,0 +1,63 @@
+LIST:
+-----
+01.List Access
+Given a list of integers and a zero-based index, print the element at that index.
+
+size=int(input())
+li=[]
+for i in range(0,size):
+  li.append(int(input()))
+index=int(input())
+print(li[index])
+------------------------------------------------------------------------------------------
+02.List Operations
+Given a list of integers, perform these operations in order:
+1.Add the given value to the end of the list.
+2.Insert another value at the specified position. Positions are zero-based, so position 0 is the beginning of the list.
+3.Remove the first occurrence of the given value.
+Print the list after all three operations, with its values separated by spaces.
+
+size=int(input())
+li=list(map(int,input().split()))
+val_append=int(input())
+li.append(val_append)
+k,s=map(int,input().split())
+li.insert(s,k)
+x=int(input())
+li.remove(x)
+for i in li:
+  print(i,end=" ")
+------------------------------------------------------------------------------------------
+03.Array Editing
+Given an array, perform exactly one operation: delete an element at a specified index, or update the element at that index with a new value. Indices are zero-based, so the first element is at index 0.
+
+------------------------------------------------------------------------------------------
+04.List Arithmetic
+Given five integers, calculate their sum and product using a loop. Read the numbers into a list, then visit each element to update both results.
+
+li=list(map(int,input().split()))
+total=0
+product=1
+for x in li:
+  total+=x
+  product*=x
+print(total)
+print(product)
+------------------------------------------------------------------------------------------
+12.Merge Lists
+Given two lists of integers, create a new list containing all elements of the first list followed by all elements of the second list. Preserve the order of the elements. Do not use extend(); add the elements individually, for example by appending them in a loop.
+
+n,m=map(int,input().split())
+ln1=[]
+ln2=[]
+if n!=0:
+  ln1=list(map(int,input().split()))
+if m!=0:
+  ln2=list(map(int,input().split()))
+ln3=[]
+for i in ln1:
+  ln3.append(i)
+for i in ln2:
+  ln3.append(i)
+print(*ln3)
+------------------------------------------------------------------------------------------
