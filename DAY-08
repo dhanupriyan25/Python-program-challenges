@@ -44,6 +44,94 @@ for x in li:
 print(total)
 print(product)
 ------------------------------------------------------------------------------------------
+5.Even Odd Count
+Given a list of integers, count how many are even and how many are odd. The number 0 is considered even.
+
+n=int(input())
+l=list(map(int,input().split()))
+even=0
+odd=0
+for i in l:
+  if i%2==0:
+    even+=1
+  else:
+    odd+=1
+print(even,odd)
+------------------------------------------------------------------
+6.Sign Counts
+Given a list of integers, count how many are positive, how many are negative, and how many are zero.
+
+n=int(input())
+l=list(map(int,input().split()))
+p=0
+n=0
+z=0
+for i in l:
+  if i>0:
+    p+=1
+  elif i<0:
+    n+=1
+  else:
+    z+=1
+print(p,n,z)
+-----------------------------------------------------------------
+7.Even and Odd
+Given a list of integers, separate the numbers into even and odd lists. Preserve the original order of the numbers within each list.
+
+n=int(input())
+l=list(map(int,input().split()))
+even=[x for x in l if x%2==0]
+odd=[x for x in l if x%2!=0]
+if even:
+  print("Even:",*even)
+else:
+  print("Even: NONE")
+if odd:
+  print("Odd:",*odd)
+else:
+  print("Odd: NONE")
+------------------------------------------------------------------
+8.Count List Items
+Given a line of space-separated integers, determine how many values it contains without using the len() function. Count the items by iterating through them. An empty line represents an empty list.
+
+l=list(map(int,input().split()))
+count=0
+for i in l:
+  count+=1
+print(count)
+--------------------------------------------------
+9.List Extremes
+Given a list of integers, find its largest and smallest elements without using max() or min(). Scan the list to determine both values.
+
+n=int(input())
+l=list(map(int,input().split()))
+sl=sorted(l)
+print(sl[-1],sl[0])
+--------------------------------------------------------------------
+10.Second Largest
+Given a list of integers, find its second-largest distinct value without using any sorting function. If the list contains fewer than two distinct values, output NONE.
+
+n = int(input())
+l = list(map(int, input().split()))
+sl = sorted(set(l))
+if len(sl)<2:
+    print("NONE")
+else:
+    print(sl[-2])
+--------------------------------------------------------------
+11.Manual Reversal
+Given a list of integers, print its elements in reverse order. Do not use a built-in reverse() method or slicing to reverse the list; rearrange or access the elements manually.
+
+s1=int(input())
+s=list(map(int,input().split()))
+start=0
+end=s1-1
+while(start<end):
+  s[start],s[end]=s[end],s[start]
+  start+=1
+  end-=1
+print(*s)
+--------------------------------------------------------------------------
 12.Merge Lists
 Given two lists of integers, create a new list containing all elements of the first list followed by all elements of the second list. Preserve the order of the elements. Do not use extend(); add the elements individually, for example by appending them in a loop.
 
@@ -60,4 +148,26 @@ for i in ln1:
 for i in ln2:
   ln3.append(i)
 print(*ln3)
+-------------------------------------------------------
+13.Remove Elements
+Given a list of integers and a target integer, remove every occurrence of the target while keeping the remaining elements in their original order.
+
+n=int(input())
+li=list(map(int,input().split()))
+a=int(input())
+c=[]
+for b in li:
+  if a!=b:
+     c.append(b)
+print(*c)
 ------------------------------------------------------------------------------------------
+14.Number Split
+Given a list of integers, separate the positive numbers from the negative numbers. Keep the original order within each group. Ignore zeros.
+
+n=int(input())
+l=list(map(int,input().split()))
+pos=[x for x in l if x>0]
+neg=[x for x in l if x<0]
+print(*pos)
+print(*neg)
+------------------------------------------------xxxxxx----------------------------------
